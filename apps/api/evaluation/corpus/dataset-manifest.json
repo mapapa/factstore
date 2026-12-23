@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-19T13:44:25.843Z",
+  "corpus": "C:\\Users\\ma_pa\\dev\\factstore\\data",
+  "sourceDocuments": 25,
+  "formatCounts": {
+    ".pdf": 9,
+    ".docx": 10,
+    ".xlsx": 6
+  },
+  "parsedSections": 13731,
+  "deterministicFacts": 0,
+  "parseFailures": 0,
+  "fullEvaluationCases": 13731,
+  "representativeEvaluationCases": 25,
+  "genuineContradictions": 33,
+  "legitimateUpdates": 4,
+  "nonContradictionTraps": 9,
+  "reviewQueueCases": 46,
+  "datasets": {
+    "inventory": [
+      "corpus-inventory.json",
+      "corpus-inventory.csv"
+    ],
+    "evaluation": [
+      "corpus-evaluation-cases.json",
+      "corpus-evaluation-cases-sample.json"
+    ],
+    "contradictions": [
+      "contradiction-golden-cases.json",
+      "contradiction-golden-cases.csv",
+      "contradiction-review-queue.json",
+      "contradiction-review-queue.csv"
+    ]
+  },
+  "limitations": [
+    "Deterministic extraction labels are baselines, not semantic ground truth.",
+    "The current deterministic extractor found zero facts across the 13,731 parsed sections.",
+    "PageIndex summaries and hierarchy are source-text baselines awaiting human review.",
+    "Contradiction labels originate from the interviewer answer key and require source-evidence review.",
+    "The extra Software Engineering task PDF is excluded from the 25-document corpus."
+  ]
+}

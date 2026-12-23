@@ -1,0 +1,259 @@
+{
+  "generatedAt": "2026-12-19T13:44:25.783Z",
+  "corpus": "C:\\Users\\ma_pa\\dev\\factstore\\data",
+  "expectedDocuments": 25,
+  "actualDocuments": 25,
+  "parseFailures": [],
+  "inventory": [
+    {
+      "filename": "01_Annual_Report_FY2026.pdf",
+      "bytes": 162353,
+      "sha256": "776f6c01570a265383b9d0e02268eb5d3c4e38d93392084059b86b46bb04ce2c",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 47,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "02_Investor_Briefing_FY2026.pdf",
+      "bytes": 74196,
+      "sha256": "d1fc38f5146a1549814e17411edef4a6835d69f3a8a12bf3d214662ebf191b54",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 11,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "03_Board_Minutes_Jul-Nov_2025.docx",
+      "bytes": 66992,
+      "sha256": "21fc2fe0420b39e78957f9b1e3ed9b48585939254c6047644157eb57a83adac7",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 1578,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "04_Board_Minutes_Jan-Mar_2026.docx",
+      "bytes": 64170,
+      "sha256": "76274d44b0859e071fc5f6238c7981f8229e17b9c94dd7381c654acdd50489e8",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 1542,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "05_Employee_Handbook_v4.2.docx",
+      "bytes": 48904,
+      "sha256": "90e0670db2544e1bfba99008402705b2f68b29a366efd0e336980bbc30c52871",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 496,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "06_HR_Memo_Annual_Leave_Mar2026.pdf",
+      "bytes": 46449,
+      "sha256": "47fa9f08fe495259584d27e5d2bb10ffc8f7be5b3b2eaa7f2e284392b21463f8",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 2,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "07_Org_Chart_and_Directory_Feb2026.xlsx",
+      "bytes": 33576,
+      "sha256": "edebb2a5dc7d80276e7e4c9426c16f1412f61bc2925f405c8e4b2ac6dc942edd",
+      "format": ".xlsx",
+      "status": "parsed",
+      "sections": 532,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "08_Health_and_Safety_Annual_Review_2025.docx",
+      "bytes": 51130,
+      "sha256": "5f173b31babcfdeaf35cfe8c5af8e10a7e8e6acc1c189f72185933903b53054b",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 1606,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "09_Information_Security_Policy_v3.docx",
+      "bytes": 49242,
+      "sha256": "496d8db2408b7c60b87b5894da5783e189133912c634490c93cfda684f82691f",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 1009,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "10_Data_Protection_and_Retention_Policy_v2.1.pdf",
+      "bytes": 79160,
+      "sha256": "146bec63c90aabf54a8d5ca8dcbd853d5aabf302791dc1b9824e3c4820c9f1c1",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 14,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "11_Business_Continuity_and_DR_Plan_v2.docx",
+      "bytes": 47674,
+      "sha256": "ce7e427de2593dcedad4e2834f94d3e6cb1372a58c919fd728f265ae9fa56a68",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 805,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "12_Security_Incident_Report_INC-2025-014.pdf",
+      "bytes": 84160,
+      "sha256": "5ffc7a624ac3a5ee359465e16c2d9bd7c967266abb8b0f409e3c49c64b4ce0e9",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 14,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "13_Customer_Notification_INC-2025-014.docx",
+      "bytes": 39116,
+      "sha256": "ea808416b77dc78c314808e7fe82b26a1e07931a9dfe7229955dc71a36c77596",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 27,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "14_Master_Supply_Agreement_Castellan_Steel.pdf",
+      "bytes": 103901,
+      "sha256": "dfdf8b10d6d2e3c6e87ffa6b303c8ab3508c1f61dabd14664ba5667a412b8795",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 24,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "15_Supplier_Register_Jan2026.xlsx",
+      "bytes": 19934,
+      "sha256": "3eb92a30a758dee537ee00f537f13d7d65906d6f3a408c15725f8d482583bd28",
+      "format": ".xlsx",
+      "status": "parsed",
+      "sections": 202,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "16_Framework_Agreement_Nordhaven_Water.pdf",
+      "bytes": 95207,
+      "sha256": "166df52ebb5216f87eba35036dd1adbb27849f3134d9c9952717da92c033c19e",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 21,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "17_Price_List_2026.xlsx",
+      "bytes": 28136,
+      "sha256": "48d7fa243bdad966dc4cc7ffa3367870ae522587c64640500056f501e1605599",
+      "format": ".xlsx",
+      "status": "parsed",
+      "sections": 373,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "18_Insurance_Schedule_2025-26.pdf",
+      "bytes": 70583,
+      "sha256": "5eee71e07818fbb3bc6a6946dbdf52968f08bfa1e027c274855542e7691ed3c0",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 11,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "19_Delegation_of_Authority_Matrix_v3.xlsx",
+      "bytes": 7083,
+      "sha256": "ed14519450d3cd28ca7131eca78d43d2410d98068653e25a15179f7932ae125f",
+      "format": ".xlsx",
+      "status": "parsed",
+      "sections": 24,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "20_HV-Series_Product_Datasheet_RevC.pdf",
+      "bytes": 66423,
+      "sha256": "db3a38edc1995a3e6fe728297aeb6ea0cd9c8c988e6dccabc66ecf353030a08a",
+      "format": ".pdf",
+      "status": "parsed",
+      "sections": 8,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "21_HV-Series_IOM_Manual_Rev7.docx",
+      "bytes": 57567,
+      "sha256": "7081bf76e8f576ff284ab11a55734b9cb845681a1eb9705154e4cc2d2a0f0729",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 2388,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "22_Warranty_and_Returns_Policy_v5.docx",
+      "bytes": 47508,
+      "sha256": "415cdfadb5f242a03369b8195c5ee4a28e9e0dab049d287482ac02e2ff350643",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 2025,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "23_Certification_and_Environmental_Register.xlsx",
+      "bytes": 18224,
+      "sha256": "aec928b2028a740bd8325c8485f1aaedc8251fd8dd0abaac30ffff6b6d7dd253",
+      "format": ".xlsx",
+      "status": "parsed",
+      "sections": 156,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "24_Management_Accounts_FY2026.xlsx",
+      "bytes": 26841,
+      "sha256": "ade82fb5853bceff311c3ae8f58fd2027eb96971f26ab2392bfba73005fdb705",
+      "format": ".xlsx",
+      "status": "parsed",
+      "sections": 313,
+      "deterministicFacts": 0,
+      "error": null
+    },
+    {
+      "filename": "25_Project_Lantern_IC_Paper_Jan2026.docx",
+      "bytes": 51380,
+      "sha256": "7a83534bceddbb96d1e9b96a41943a624a138e83dca3e1825fb0dd0b7a86006e",
+      "format": ".docx",
+      "status": "parsed",
+      "sections": 503,
+      "deterministicFacts": 0,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "generatedAt": "2026-12-19T13:44:25.843Z",
+  "source": "Harrowgate_Contradictions_Answer_Key_INTERVIEWERS_ONLY.md",
+  "warning": "Labels originate from the interviewer answer key. Source evidence must be reviewed before production use.",
+  "genuineContradictions": [
+    {
+      "id": "C01",
+      "topic": "FY2026 revenue / EBITDA",
+      "where": "01 Annual Report; 24 Mgmt Accounts (P&L, formula totals)",
+      "conflict": "£61.4m revenue and £8.9m EBITDA in the AR, versus £61.9m and £9.25m in the workbook. The workbook is marked \"pre-audit\", so the AR is probably the audited correction.",
+      "level": "L3 (needs summing)",
+      "resolution": "Supersede (audited wins); annotate the workbook",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf",
+        "24_Management_Accounts_FY2026.xlsx"
+      ]
+    },
+    {
+      "id": "C02",
+      "topic": "Revenue growth",
+      "where": "01 AR; 02 Investor Briefing",
+      "conflict": "The AR gives 8.1% (56.8 → 61.4). The briefing says \"up 9%\".",
+      "level": "L2",
+      "resolution": "Correct briefing",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf",
+        "02_Investor_Briefing_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "C03",
+      "topic": "Derby headcount at 31 Dec 2025",
+      "where": "07 Org Chart (Headcount summary, from COUNTIF); 24 Mgmt Accounts (Headcount, Dec-25); 08 H&S Review (site profiles)",
+      "conflict": "The org chart and management accounts both give 142. The H&S review gives 131. The other sites agree.",
+      "level": "L2",
+      "resolution": "Correct H&S review",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "07_Org_Chart_and_Directory_Feb2026.xlsx",
+        "24_Management_Accounts_FY2026.xlsx",
+        "08_Health_and_Safety_Annual_Review_2025.docx"
+      ]
+    },
+    {
+      "id": "C04",
+      "topic": "CFO identity",
+      "where": "07 Org Chart (Leadership, dated 1 Feb 2026); 01, 03, 19",
+      "conflict": "The org chart still shows Eleanor Marsh as CFO. She left on 30 Nov 2025, and Tomasz Wierzbicki has been interim CFO since 1 Dec 2025. The org chart also lists him only as Polska FD.",
+      "level": "L2 (stale)",
+      "resolution": "Update org chart",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "07_Org_Chart_and_Directory_Feb2026.xlsx",
+        "01_Annual_Report_FY2026.pdf",
+        "03_Board_Minutes_Jul-Nov_2025.docx",
+        "19_Delegation_of_Authority_Matrix_v3.xlsx"
+      ]
+    },
+    {
+      "id": "C05",
+      "topic": "CEO start",
+      "where": "01 AR (appointed 1 April 2022); 02 Briefing (\"since January 2022\")",
+      "conflict": "Different start dates for the same appointment.",
+      "level": "L1",
+      "resolution": "Clarify",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf",
+        "02_Investor_Briefing_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "C06",
+      "topic": "Customer contract record retention",
+      "where": "10 DP Policy (6 years after contract end); 09 InfoSec Appendix B (7 years)",
+      "conflict": "Different retention periods for the same record type.",
+      "level": "L1 (buried in appendix)",
+      "resolution": "Choose one; align the schedules",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "10_Data_Protection_and_Retention_Policy_v2.1.pdf",
+        "09_Information_Security_Policy_v3.docx"
+      ]
+    },
+    {
+      "id": "C07",
+      "topic": "Data location",
+      "where": "10 DP Policy (all personal data, including backups, stays in the UK); 11 BCP s.4 (backups of CRM/HR replicated to AWS eu-central-1, Frankfurt); 15 Supplier Register (AWS Luxembourg, \"Backup replication\")",
+      "conflict": "A detector has to know that Frankfurt is outside the UK.",
+      "level": "L3",
+      "resolution": "Escalate; this is a compliance issue, not just an edit",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "10_Data_Protection_and_Retention_Policy_v2.1.pdf",
+        "11_Business_Continuity_and_DR_Plan_v2.docx",
+        "15_Supplier_Register_Jan2026.xlsx"
+      ]
+    },
+    {
+      "id": "C08",
+      "topic": "ERP recovery objective",
+      "where": "09 InfoSec s.14 (RTO 24h, RPO 4h); 11 BCP s.4 (RTO 4h, RPO 1h)",
+      "conflict": "InfoSec claims to be \"aligned\" with the BCP but gives different values.",
+      "level": "L1",
+      "resolution": "Choose one",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "09_Information_Security_Policy_v3.docx",
+        "11_Business_Continuity_and_DR_Plan_v2.docx"
+      ]
+    },
+    {
+      "id": "C09",
+      "topic": "Minimum password length",
+      "where": "09 InfoSec (14 characters); 05 Handbook s.12 (12 characters)",
+      "conflict": "Different minimums for the same rule.",
+      "level": "L1",
+      "resolution": "Supersede the handbook with policy",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "09_Information_Security_Policy_v3.docx",
+        "05_Employee_Handbook_v4.2.docx"
+      ]
+    },
+    {
+      "id": "C10",
+      "topic": "Annual leave from 1 Apr 2026",
+      "where": "04 Minutes 24 Feb 2026 (resolved 26 days); 06 HR Memo 2 Mar 2026 (27 days \"following approval by the Board\"); 05 Handbook (25 days, superseded)",
+      "conflict": "The 25 → new figure change is a legitimate **update**. The 26 vs 27 clash is a genuine contradiction.",
+      "level": "L2",
+      "resolution": "Update the handbook; correct the memo or minutes",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "04_Board_Minutes_Jan-Mar_2026.docx",
+        "06_HR_Memo_Annual_Leave_Mar2026.pdf",
+        "05_Employee_Handbook_v4.2.docx"
+      ]
+    },
+    {
+      "id": "C11",
+      "topic": "Meal allowance",
+      "where": "05 Handbook s.10 (£35/day) vs Appendix B (£30/day)",
+      "conflict": "Contradiction inside a single document.",
+      "level": "L2",
+      "resolution": "Fix in place",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "05_Employee_Handbook_v4.2.docx"
+      ]
+    },
+    {
+      "id": "C12",
+      "topic": "Castellan payment terms",
+      "where": "14 MSA cl.12.9 (60 days from end of month); 15 Supplier Register (30)",
+      "conflict": "Different payment terms for the same supplier.",
+      "level": "L2 (clause vs cell)",
+      "resolution": "The contract governs; fix the register",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "14_Master_Supply_Agreement_Castellan_Steel.pdf",
+        "15_Supplier_Register_Jan2026.xlsx"
+      ]
+    },
+    {
+      "id": "C13",
+      "topic": "Nordhaven liability cap",
+      "where": "16 Contract cl.18.9 (greater of £2m and 150% of trailing 12-month charges); 03 Minutes 17 Jul 2025 (100% of annual contract value)",
+      "conflict": "The minutes misstate the contract.",
+      "level": "L2",
+      "resolution": "The contract governs; correct the minutes",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf",
+        "03_Board_Minutes_Jul-Nov_2025.docx"
+      ]
+    },
+    {
+      "id": "C14",
+      "topic": "Nordhaven term",
+      "where": "16 Contract: cl.19.9 (5 years from 1 Jul 2025, so expiry 30 Jun 2030) vs Schedule 1 (expiry 30 June 2029)",
+      "conflict": "Contradiction inside a single document, found only by date arithmetic.",
+      "level": "L3",
+      "resolution": "Legal review",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf"
+      ]
+    },
+    {
+      "id": "C15",
+      "topic": "HV-400 max working pressure",
+      "where": "21 IOM Manual, HV-400 chapter (16 bar, hydrotest 24); 20 Datasheet and 17 Price List (25 bar)",
+      "conflict": "The 16 bar value is copied from the HV-250. This is a safety-relevant error.",
+      "level": "L2 (model-level entity)",
+      "resolution": "Correct the manual; escalate",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "21_HV-Series_IOM_Manual_Rev7.docx",
+        "20_HV-Series_Product_Datasheet_RevC.pdf"
+      ]
+    },
+    {
+      "id": "C16",
+      "topic": "Standard warranty",
+      "where": "20 Datasheet (18 months from delivery); 22 Warranty Policy (24 months from commissioning or 30 from delivery)",
+      "conflict": "Different standard warranty terms.",
+      "level": "L1",
+      "resolution": "The policy governs",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "20_HV-Series_Product_Datasheet_RevC.pdf",
+        "22_Warranty_and_Returns_Policy_v5.docx"
+      ]
+    },
+    {
+      "id": "C17",
+      "topic": "2026 price validity",
+      "where": "17 Price List (held until 31 Dec 2026); 04 Minutes 24 Feb 2026 (+4.5% from 1 Apr 2026)",
+      "conflict": "A later decision overrides a stated commitment.",
+      "level": "L2",
+      "resolution": "Update the price list (re-issue)",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "17_Price_List_2026.xlsx",
+        "04_Board_Minutes_Jan-Mar_2026.docx"
+      ]
+    },
+    {
+      "id": "C18",
+      "topic": "Cyber insurance limit",
+      "where": "09 InfoSec s.14 (£10m); 18 Insurance Schedule and 03 Minutes (£5m)",
+      "conflict": "Different limits for the same policy.",
+      "level": "L1",
+      "resolution": "The schedule governs",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "09_Information_Security_Policy_v3.docx",
+        "18_Insurance_Schedule_2025-26.pdf"
+      ]
+    },
+    {
+      "id": "C19",
+      "topic": "Product liability cover vs contractual requirement",
+      "where": "16 Contract cl.17.9 (≥ £25m required); 18 Schedule (£20m)",
+      "conflict": "A compliance gap rather than a factual clash; a good discussion point.",
+      "level": "L3",
+      "resolution": "Escalate",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf",
+        "18_Insurance_Schedule_2025-26.pdf"
+      ]
+    },
+    {
+      "id": "C20",
+      "topic": "Incident facts",
+      "where": "12 Incident Report (detected 14 Oct, 3,412 records, ICO notified 17 Oct); 13 Customer Letter (identified 16 Oct, ~2,900 records); 03 Minutes 27 Nov (ICO notified 20 Oct)",
+      "conflict": "Three clashes. A 20 Oct notification would breach the 72-hour rule.",
+      "level": "L1/L2",
+      "resolution": "The report governs; flag the regulatory risk",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "12_Security_Incident_Report_INC-2025-014.pdf",
+        "13_Customer_Notification_INC-2025-014.docx",
+        "03_Board_Minutes_Jul-Nov_2025.docx"
+      ]
+    },
+    {
+      "id": "C21",
+      "topic": "Incident root cause",
+      "where": "01 AR principal risks (\"phishing attack on an employee\"); 12 Report and 03 Minutes (third-party VPN credentials; report says explicitly that there was no phishing); 13 Letter (consistent with the report)",
+      "conflict": "A public document misstates the cause.",
+      "level": "L2",
+      "resolution": "Correct the AR",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf",
+        "12_Security_Incident_Report_INC-2025-014.pdf",
+        "13_Customer_Notification_INC-2025-014.docx"
+      ]
+    },
+    {
+      "id": "C22",
+      "topic": "ISO 14001",
+      "where": "01 AR (\"all manufacturing sites hold ISO 14001\"); 23 Register (Gdańsk lapsed 30 Nov 2025)",
+      "conflict": "The detector needs the register's status and the date.",
+      "level": "L3",
+      "resolution": "Correct the AR",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf",
+        "23_Certification_and_Environmental_Register.xlsx"
+      ]
+    },
+    {
+      "id": "C23",
+      "topic": "Board capex threshold",
+      "where": "03 Minutes 17 Jul 2025 (above £250k needs Board approval); 19 DoA (> £500k within budget; v2.0 April 2024 and v3.0 made \"no threshold changes\")",
+      "conflict": "The version history rules out \"it changed\". The £250k figure is the *outside-budget* threshold.",
+      "level": "L3",
+      "resolution": "Clarify",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "03_Board_Minutes_Jul-Nov_2025.docx",
+        "19_Delegation_of_Authority_Matrix_v3.xlsx"
+      ]
+    },
+    {
+      "id": "C24",
+      "topic": "Lantern price",
+      "where": "04 Minutes (EV €14.8m approved); 25 IC Paper (€14.2m ≈ £12.1m); 02 Briefing (€14.2m); 01 AR note 27 (£12.1m)",
+      "conflict": "A currency conversion is needed to connect the AR to the others.",
+      "level": "L3",
+      "resolution": "Clarify with the SPA",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "04_Board_Minutes_Jan-Mar_2026.docx",
+        "25_Project_Lantern_IC_Paper_Jan2026.docx",
+        "02_Investor_Briefing_FY2026.pdf",
+        "01_Annual_Report_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "C26",
+      "topic": "Registered office",
+      "where": "16 Contract (Calder Park, WF4 3TB); 01, 05, 14 (Unit 4, Calder Park Industrial Estate, WF2 7AW)",
+      "conflict": "Different postcodes for the same address.",
+      "level": "L2 (near-match addresses)",
+      "resolution": "Correct",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf",
+        "01_Annual_Report_FY2026.pdf",
+        "05_Employee_Handbook_v4.2.docx",
+        "14_Master_Supply_Agreement_Castellan_Steel.pdf"
+      ]
+    },
+    {
+      "id": "C27",
+      "topic": "Company number",
+      "where": "18 Insurance Schedule (08471726); everywhere else 08417726",
+      "conflict": "A transposition error, which defeats exact matching.",
+      "level": "L2",
+      "resolution": "Correct",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "18_Insurance_Schedule_2025-26.pdf"
+      ]
+    },
+    {
+      "id": "C28",
+      "topic": "Castings sourcing",
+      "where": "11 BCP s.6 (dual-sourced with Brenner Guss, 70:30); 15 Register (Castellan sole source; Brenner \"prospective, qualification not started\"); 14 MSA cl.2.9 (exclusive appointment); 03 Minutes Sept (no second source)",
+      "conflict": "Four documents contradict the BCP.",
+      "level": "L2",
+      "resolution": "Correct the BCP; this is also a continuity risk",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "11_Business_Continuity_and_DR_Plan_v2.docx",
+        "15_Supplier_Register_Jan2026.xlsx",
+        "14_Master_Supply_Agreement_Castellan_Steel.pdf",
+        "03_Board_Minutes_Jul-Nov_2025.docx"
+      ]
+    },
+    {
+      "id": "C29",
+      "topic": "RIDDOR count FY2026",
+      "where": "01 AR (\"two, both at Derby\"); 08 H&S log (3 Jun Derby, 19 Aug Wakefield, 21 Nov Derby all fall in FY2026)",
+      "conflict": "The detector has to map the calendar-year log onto the FY window, and the Q1 2026 incidents are unknown.",
+      "level": "L3",
+      "resolution": "Clarify",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf",
+        "08_Health_and_Safety_Annual_Review_2025.docx",
+        "19_Delegation_of_Authority_Matrix_v3.xlsx",
+        "21_HV-Series_IOM_Manual_Rev7.docx"
+      ]
+    },
+    {
+      "id": "C30",
+      "topic": "Data Protection Officer",
+      "where": "09 InfoSec s.2 (Martin Kell); 10, 05, 07, 13 (Grace Adeyemi; Martin Kell is the Derby Site Director in 07)",
+      "conflict": "The wrong person is named as DPO.",
+      "level": "L1",
+      "resolution": "Correct InfoSec",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "09_Information_Security_Policy_v3.docx",
+        "10_Data_Protection_and_Retention_Policy_v2.1.pdf",
+        "05_Employee_Handbook_v4.2.docx",
+        "07_Org_Chart_and_Directory_Feb2026.xlsx",
+        "13_Customer_Notification_INC-2025-014.docx"
+      ]
+    },
+    {
+      "id": "C31",
+      "topic": "Highest classification level",
+      "where": "09 InfoSec (Restricted); 10 DP Policy (Highly Confidential)",
+      "conflict": "The two documents use different taxonomies.",
+      "level": "L2 (terminology)",
+      "resolution": "Align",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "09_Information_Security_Policy_v3.docx",
+        "10_Data_Protection_and_Retention_Policy_v2.1.pdf"
+      ]
+    },
+    {
+      "id": "C32",
+      "topic": "CIO reporting line",
+      "where": "09 InfoSec (reports to COO); 07 Org Chart (reports to CFO)",
+      "conflict": "Different reporting lines for the same role.",
+      "level": "L1",
+      "resolution": "Clarify",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "09_Information_Security_Policy_v3.docx",
+        "07_Org_Chart_and_Directory_Feb2026.xlsx"
+      ]
+    },
+    {
+      "id": "C33",
+      "topic": "Pennine MFA",
+      "where": "15 Register (security review 12 Jun 2025: MFA on remote access \"Yes\"); 12 Report (VPN account had no MFA under an unreviewed legacy exception)",
+      "conflict": "The register claims a control that the incident report shows was missing.",
+      "level": "L3",
+      "resolution": "Correct; audit point",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "15_Supplier_Register_Jan2026.xlsx",
+        "12_Security_Incident_Report_INC-2025-014.pdf"
+      ]
+    },
+    {
+      "id": "C34",
+      "topic": "Nordhaven signing authority",
+      "where": "16 Contract (signed by COO 27 Jun 2025, about £4.2m a year × 5 = about £21m); 19 DoA C1 (> £10m needs Board); 03 Minutes (Board only \"noted\" it afterwards)",
+      "conflict": "Implied by combining documents; there is no direct textual clash.",
+      "level": "L3",
+      "resolution": "Escalate (governance)",
+      "labelClass": "genuine-contradiction",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf",
+        "19_Delegation_of_Authority_Matrix_v3.xlsx",
+        "03_Board_Minutes_Jul-Nov_2025.docx"
+      ]
+    }
+  ],
+  "legitimateUpdates": [
+    {
+      "id": "U1",
+      "where": "05 Handbook vs 04 Minutes / 06 Memo",
+      "change": "Leave goes from 25 days to the new entitlement from 1 Apr 2026 (but see C10).",
+      "labelClass": "legitimate-update",
+      "documents": [
+        "05_Employee_Handbook_v4.2.docx"
+      ]
+    },
+    {
+      "id": "U2",
+      "where": "25 IC Paper vs 01 AR / 02 Briefing",
+      "change": "Completion was targeted for Q3 FY2027 and actually happened on 15 Apr 2026.",
+      "labelClass": "legitimate-update",
+      "documents": [
+        "25_Project_Lantern_IC_Paper_Jan2026.docx"
+      ]
+    },
+    {
+      "id": "U3",
+      "where": "03 Minutes Jul vs Sep/Nov, 01 AR",
+      "change": "The CFO changes from Marsh to Wierzbicki (interim) from 1 Dec 2025.",
+      "labelClass": "legitimate-update",
+      "documents": [
+        "03_Board_Minutes_Jul-Nov_2025.docx",
+        "01_Annual_Report_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "U4",
+      "where": "17 Price List vs 04 Minutes",
+      "change": "The price increase is also a valid update to list prices (see C17).",
+      "labelClass": "legitimate-update",
+      "documents": [
+        "17_Price_List_2026.xlsx"
+      ]
+    }
+  ],
+  "nonContradictionTraps": [
+    {
+      "id": "T1",
+      "where": "01 AR (average employees 486) vs 24 Headcount (Mar-26 = 512, Dec-25 = 505)",
+      "reason": "One is an average and the others are period-end figures. The workbook's own average formula gives 486.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "T2",
+      "where": "01 AR (LTIFR 0.68, FY2026) vs 08 H&S (0.82, calendar 2025)",
+      "reason": "The two figures cover different periods.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "01_Annual_Report_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "T3",
+      "where": "16 Contract (36-month warranty) vs 22 Policy (24/30 months)",
+      "reason": "The contract-specific override is expressly allowed by the policy.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf"
+      ]
+    },
+    {
+      "id": "T4",
+      "where": "16 Contract Schedule 2 framework prices vs 17 Price List",
+      "reason": "The difference is a documented 10% discount.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "16_Framework_Agreement_Nordhaven_Water.pdf"
+      ]
+    },
+    {
+      "id": "T5",
+      "where": "03/04 Minutes (FY2026 budget £63.0m) vs 01 AR actual £61.4m",
+      "reason": "One is a budget and the other is an actual.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "03_Board_Minutes_Jul-Nov_2025.docx"
+      ]
+    },
+    {
+      "id": "T6",
+      "where": "HV-400 (25 bar) vs HV-400S (32 bar)",
+      "reason": "These are different models with similar names.",
+      "labelClass": "non-contradiction-trap",
+      "documents": []
+    },
+    {
+      "id": "T7",
+      "where": "25 IC Paper €14.2m vs 01 AR £12.1m",
+      "reason": "The figures are consistent at €1 = £0.852; only the minutes' €14.8m is wrong.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "25_Project_Lantern_IC_Paper_Jan2026.docx"
+      ]
+    },
+    {
+      "id": "T8",
+      "where": "02 Briefing net debt £1.6m vs 01 AR balance sheet",
+      "reason": "It reconciles: £6.5m loans less £4.9m cash.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "02_Investor_Briefing_FY2026.pdf"
+      ]
+    },
+    {
+      "id": "T9",
+      "where": "15 Register Castellan spend vs 14 MSA prices",
+      "reason": "There is no total in the MSA to conflict with.",
+      "labelClass": "non-contradiction-trap",
+      "documents": [
+        "15_Supplier_Register_Jan2026.xlsx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+{
+  "generatedAt": "2026-12-19T13:44:25.842Z",
+  "warning": "One review-required deterministic baseline case per numbered document. Use this sample for fast model evaluation.",
+  "cases": [
+    {
+      "id": "01_Annual_Report_FY2026:page:1",
+      "documentId": "01_Annual_Report_FY2026",
+      "sourceFile": "01_Annual_Report_FY2026.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Annual Report and Financial Statements   PUBLIC ON FILING Page 1  Annual Report and Financial Statements  For the year ended 31 March 2026  Company   Harrowgate Fluid Systems Ltd Registered number   08417726 Registered office   Unit 4, Calder Park Industrial Estate, Wakefield, West Yorkshire, WF2 7AW Approved by the Board   18 June 2026",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Annual Report and Financial Statements   PUBLIC ON FILING Page 1  Annual Report and Financial Statements  For the year ended 31 March 2026  Company   Harrowgate Fluid Systems Ltd Registered number   08417726 Registered office   Unit 4, Calder Park Industrial Estate, Wakefield, West Yorkshire, WF2 7AW Approved by the Board   18 June 2026",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "annual",
+          "report",
+          "and",
+          "financial",
+          "statements",
+          "public",
+          "on",
+          "filing"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "01_Annual_Report_FY2026"
+      ],
+      "expectedEvidenceIds": [
+        "01_Annual_Report_FY2026:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "02_Investor_Briefing_FY2026:page:1",
+      "documentId": "02_Investor_Briefing_FY2026",
+      "sourceFile": "02_Investor_Briefing_FY2026.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Investor and Lender Briefing   CONFIDENTIAL Page 1  Investor and Lender Briefing  Full-year results FY2026 — speaker notes and supporting pages  Prepared by   Investor Relations, Harrowgate Fluid Systems Ltd Date   9 July 2026 Audience   Shareholders of Harrowgate Holdings Ltd and lending banks",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Investor and Lender Briefing   CONFIDENTIAL Page 1  Investor and Lender Briefing  Full-year results FY2026 — speaker notes and supporting pages  Prepared by   Investor Relations, Harrowgate Fluid Systems Ltd Date   9 July 2026 Audience   Shareholders of Harrowgate Holdings Ltd and lending banks",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "investor",
+          "and",
+          "lender",
+          "briefing",
+          "confidential",
+          "page",
+          "full",
+          "year"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "02_Investor_Briefing_FY2026"
+      ],
+      "expectedEvidenceIds": [
+        "02_Investor_Briefing_FY2026:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "03_Board_Minutes_Jul-Nov_2025:paragraph:1",
+      "documentId": "03_Board_Minutes_Jul-Nov_2025",
+      "sourceFile": "03_Board_Minutes_Jul-Nov_2025.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Board Minutes — July to November 2025",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Board Minutes — July to November 2025",
+        "keywords": [
+          "board",
+          "minutes",
+          "july",
+          "to",
+          "november",
+          "2025"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "board",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "03_Board_Minutes_Jul-Nov_2025"
+      ],
+      "expectedEvidenceIds": [
+        "03_Board_Minutes_Jul-Nov_2025:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "04_Board_Minutes_Jan-Mar_2026:paragraph:1",
+      "documentId": "04_Board_Minutes_Jan-Mar_2026",
+      "sourceFile": "04_Board_Minutes_Jan-Mar_2026.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Board Minutes — January to March 2026",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Board Minutes — January to March 2026",
+        "keywords": [
+          "board",
+          "minutes",
+          "january",
+          "to",
+          "march",
+          "2026"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "board",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "04_Board_Minutes_Jan-Mar_2026"
+      ],
+      "expectedEvidenceIds": [
+        "04_Board_Minutes_Jan-Mar_2026:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "05_Employee_Handbook_v4.2:paragraph:1",
+      "documentId": "05_Employee_Handbook_v4.2",
+      "sourceFile": "05_Employee_Handbook_v4.2.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Employee Handbook",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Employee Handbook",
+        "keywords": [
+          "employee",
+          "handbook"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "employee",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "05_Employee_Handbook_v4.2"
+      ],
+      "expectedEvidenceIds": [
+        "05_Employee_Handbook_v4.2:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "06_HR_Memo_Annual_Leave_Mar2026:page:1",
+      "documentId": "06_HR_Memo_Annual_Leave_Mar2026",
+      "sourceFile": "06_HR_Memo_Annual_Leave_Mar2026.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   People Update: Changes to Annual Leave and Mileage   INTERNAL Page 1  People Update: Changes to Annual Leave and Mileage  Memo to all UK employees  From   Lorna McAllister, HR Director Date   2 March 2026 Reference   HR-MEMO-2026-03",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   People Update: Changes to Annual Leave and Mileage   INTERNAL Page 1  People Update: Changes to Annual Leave and Mileage  Memo to all UK employees  From   Lorna McAllister, HR Director Date   2 March 2026 Reference   HR-MEMO-2026-03",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "people",
+          "update",
+          "changes",
+          "to",
+          "annual",
+          "leave",
+          "and",
+          "mileage"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "06_HR_Memo_Annual_Leave_Mar2026"
+      ],
+      "expectedEvidenceIds": [
+        "06_HR_Memo_Annual_Leave_Mar2026:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "07_Org_Chart_and_Directory_Feb2026:sheet:Leadership:row:1",
+      "documentId": "07_Org_Chart_and_Directory_Feb2026",
+      "sourceFile": "07_Org_Chart_and_Directory_Feb2026.xlsx",
+      "sectionId": "sheet:Leadership:row:1",
+      "sourceText": "| Harrowgate Fluid Systems Ltd — Leadership and organisation directory",
+      "location": "sheet:Leadership:row:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Sheet Leadership:row:1",
+        "summary": "| Harrowgate Fluid Systems Ltd — Leadership and organisation directory",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "leadership",
+          "and",
+          "organisation",
+          "directory"
+        ],
+        "hierarchy": [
+          "Sheet Leadership:row:1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "07_Org_Chart_and_Directory_Feb2026"
+      ],
+      "expectedEvidenceIds": [
+        "07_Org_Chart_and_Directory_Feb2026:sheet:Leadership:row:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "08_Health_and_Safety_Annual_Review_2025:paragraph:1",
+      "documentId": "08_Health_and_Safety_Annual_Review_2025",
+      "sourceFile": "08_Health_and_Safety_Annual_Review_2025.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Health and Safety Annual Review 2025",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Health and Safety Annual Review 2025",
+        "keywords": [
+          "health",
+          "and",
+          "safety",
+          "annual",
+          "review",
+          "2025"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "health",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "08_Health_and_Safety_Annual_Review_2025"
+      ],
+      "expectedEvidenceIds": [
+        "08_Health_and_Safety_Annual_Review_2025:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "09_Information_Security_Policy_v3:paragraph:1",
+      "documentId": "09_Information_Security_Policy_v3",
+      "sourceFile": "09_Information_Security_Policy_v3.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Information Security Policy",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Information Security Policy",
+        "keywords": [
+          "information",
+          "security",
+          "policy"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "information",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "09_Information_Security_Policy_v3"
+      ],
+      "expectedEvidenceIds": [
+        "09_Information_Security_Policy_v3:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "10_Data_Protection_and_Retention_Policy_v2.1:page:1",
+      "documentId": "10_Data_Protection_and_Retention_Policy_v2.1",
+      "sourceFile": "10_Data_Protection_and_Retention_Policy_v2.1.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Data Protection and Records Retention Policy   INTERNAL Page 1  Data Protection and Records Retention Policy  Version 2.1  Owner   Grace Adeyemi, Data Protection Officer Effective   1 June 2025 Approved by   Joanne Pritchard, Company Secretary",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Data Protection and Records Retention Policy   INTERNAL Page 1  Data Protection and Records Retention Policy  Version 2.1  Owner   Grace Adeyemi, Data Protection Officer Effective   1 June 2025 Approved by   Joanne Pritchard, Company Secretary",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "data",
+          "protection",
+          "and",
+          "records",
+          "retention",
+          "policy",
+          "internal",
+          "page"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "10_Data_Protection_and_Retention_Policy_v2.1"
+      ],
+      "expectedEvidenceIds": [
+        "10_Data_Protection_and_Retention_Policy_v2.1:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "11_Business_Continuity_and_DR_Plan_v2:paragraph:1",
+      "documentId": "11_Business_Continuity_and_DR_Plan_v2",
+      "sourceFile": "11_Business_Continuity_and_DR_Plan_v2.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Business Continuity and Disaster Recovery Plan",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Business Continuity and Disaster Recovery Plan",
+        "keywords": [
+          "business",
+          "continuity",
+          "and",
+          "disaster",
+          "recovery",
+          "plan"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "business",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "11_Business_Continuity_and_DR_Plan_v2"
+      ],
+      "expectedEvidenceIds": [
+        "11_Business_Continuity_and_DR_Plan_v2:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "12_Security_Incident_Report_INC-2025-014:page:1",
+      "documentId": "12_Security_Incident_Report_INC-2025-014",
+      "sourceFile": "12_Security_Incident_Report_INC-2025-014.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Security Incident Report INC-2025-014   RESTRICTED Page 1  Security Incident Report INC-2025-014  Unauthorised access to the customer relationship management system  Incident ID   INC-2025-014 Severity   High Report author   Rachel Ondaatje, Head of IT Security Report date   6 November 2025 Status   Closed — remediation complete",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Security Incident Report INC-2025-014   RESTRICTED Page 1  Security Incident Report INC-2025-014  Unauthorised access to the customer relationship management system  Incident ID   INC-2025-014 Severity   High Report author   Rachel Ondaatje, Head of IT Security Report date   6 November 2025 Status   Closed — remediation complete",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "security",
+          "incident",
+          "report",
+          "inc",
+          "2025",
+          "014",
+          "restricted",
+          "page"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "12_Security_Incident_Report_INC-2025-014"
+      ],
+      "expectedEvidenceIds": [
+        "12_Security_Incident_Report_INC-2025-014:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "13_Customer_Notification_INC-2025-014:paragraph:1",
+      "documentId": "13_Customer_Notification_INC-2025-014",
+      "sourceFile": "13_Customer_Notification_INC-2025-014.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Important information about your business contact details",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Important information about your business contact details",
+        "keywords": [
+          "important",
+          "information",
+          "about",
+          "your",
+          "business",
+          "contact",
+          "details"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "important",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "13_Customer_Notification_INC-2025-014"
+      ],
+      "expectedEvidenceIds": [
+        "13_Customer_Notification_INC-2025-014:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "14_Master_Supply_Agreement_Castellan_Steel:page:1",
+      "documentId": "14_Master_Supply_Agreement_Castellan_Steel",
+      "sourceFile": "14_Master_Supply_Agreement_Castellan_Steel.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Master Supply Agreement   CONFIDENTIAL Page 1  Master Supply Agreement  Supply of duplex stainless and grey iron castings  Parties   Harrowgate Fluid Systems Ltd and Castellan Steel Castings Ltd Date   3 March 2025 Agreement reference   HFS-PROC-MSA-0042",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Master Supply Agreement   CONFIDENTIAL Page 1  Master Supply Agreement  Supply of duplex stainless and grey iron castings  Parties   Harrowgate Fluid Systems Ltd and Castellan Steel Castings Ltd Date   3 March 2025 Agreement reference   HFS-PROC-MSA-0042",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "master",
+          "supply",
+          "agreement",
+          "confidential",
+          "page",
+          "of",
+          "duplex",
+          "stainless"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "14_Master_Supply_Agreement_Castellan_Steel"
+      ],
+      "expectedEvidenceIds": [
+        "14_Master_Supply_Agreement_Castellan_Steel:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "15_Supplier_Register_Jan2026:sheet:Approved suppliers:row:1",
+      "documentId": "15_Supplier_Register_Jan2026",
+      "sourceFile": "15_Supplier_Register_Jan2026.xlsx",
+      "sectionId": "sheet:Approved suppliers:row:1",
+      "sourceText": "| Approved Supplier Register — as at 15 January 2026",
+      "location": "sheet:Approved suppliers:row:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Sheet Approved suppliers:row:1",
+        "summary": "| Approved Supplier Register — as at 15 January 2026",
+        "keywords": [
+          "approved",
+          "supplier",
+          "register",
+          "as",
+          "at",
+          "15",
+          "january",
+          "2026"
+        ],
+        "hierarchy": [
+          "Sheet Approved suppliers:row:1"
+        ]
+      },
+      "query": "approved",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "15_Supplier_Register_Jan2026"
+      ],
+      "expectedEvidenceIds": [
+        "15_Supplier_Register_Jan2026:sheet:Approved suppliers:row:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "16_Framework_Agreement_Nordhaven_Water:page:1",
+      "documentId": "16_Framework_Agreement_Nordhaven_Water",
+      "sourceFile": "16_Framework_Agreement_Nordhaven_Water.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Framework Supply and Services Agreement   CONFIDENTIAL Page 1  Framework Supply and Services Agreement  HV-Series pumps, spares and field services  Customer   Nordhaven Water Services Ltd Supplier   Harrowgate Fluid Systems Ltd Date   27 June 2025 Contract number   NWS-FW-2025-118",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Framework Supply and Services Agreement   CONFIDENTIAL Page 1  Framework Supply and Services Agreement  HV-Series pumps, spares and field services  Customer   Nordhaven Water Services Ltd Supplier   Harrowgate Fluid Systems Ltd Date   27 June 2025 Contract number   NWS-FW-2025-118",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "framework",
+          "supply",
+          "and",
+          "services",
+          "agreement",
+          "confidential",
+          "page",
+          "hv"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "16_Framework_Agreement_Nordhaven_Water"
+      ],
+      "expectedEvidenceIds": [
+        "16_Framework_Agreement_Nordhaven_Water:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "17_Price_List_2026:sheet:Notes:row:1",
+      "documentId": "17_Price_List_2026",
+      "sourceFile": "17_Price_List_2026.xlsx",
+      "sectionId": "sheet:Notes:row:1",
+      "sourceText": "| Harrowgate Fluid Systems Ltd — List Price Schedule 2026",
+      "location": "sheet:Notes:row:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Sheet Notes:row:1",
+        "summary": "| Harrowgate Fluid Systems Ltd — List Price Schedule 2026",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "list",
+          "price",
+          "schedule",
+          "2026"
+        ],
+        "hierarchy": [
+          "Sheet Notes:row:1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "17_Price_List_2026"
+      ],
+      "expectedEvidenceIds": [
+        "17_Price_List_2026:sheet:Notes:row:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "18_Insurance_Schedule_2025-26:page:1",
+      "documentId": "18_Insurance_Schedule_2025-26",
+      "sourceFile": "18_Insurance_Schedule_2025-26.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   Schedule of Insurances 2025–26   CONFIDENTIAL Page 1  Schedule of Insurances 2025–26  Prepared by Ridings Insurance Brokers Ltd  Insured   Harrowgate Fluid Systems Ltd (company number 08471726) and subsidiaries Period   1 August 2025 to 31 July 2026 Broker contact   Helen Marchbank, Account Director Date of schedule   8 August 2025",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   Schedule of Insurances 2025–26   CONFIDENTIAL Page 1  Schedule of Insurances 2025–26  Prepared by Ridings Insurance Brokers Ltd  Insured   Harrowgate Fluid Systems Ltd (company number 08471726) and subsidiaries Period   1 August 2025 to 31 July 2026 Broker contact   Helen Marchbank, Account Director Date of schedule   8 August 2025",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "schedule",
+          "of",
+          "insurances",
+          "2025",
+          "26",
+          "confidential",
+          "page",
+          "prepared"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "18_Insurance_Schedule_2025-26"
+      ],
+      "expectedEvidenceIds": [
+        "18_Insurance_Schedule_2025-26:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "19_Delegation_of_Authority_Matrix_v3:sheet:Delegation of Authority:row:1",
+      "documentId": "19_Delegation_of_Authority_Matrix_v3",
+      "sourceFile": "19_Delegation_of_Authority_Matrix_v3.xlsx",
+      "sectionId": "sheet:Delegation of Authority:row:1",
+      "sourceText": "| Delegation of Authority Matrix — version 3.0",
+      "location": "sheet:Delegation of Authority:row:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Sheet Delegation of Authority:row:1",
+        "summary": "| Delegation of Authority Matrix — version 3.0",
+        "keywords": [
+          "delegation",
+          "of",
+          "authority",
+          "matrix",
+          "version"
+        ],
+        "hierarchy": [
+          "Sheet Delegation of Authority:row:1"
+        ]
+      },
+      "query": "delegation",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "19_Delegation_of_Authority_Matrix_v3"
+      ],
+      "expectedEvidenceIds": [
+        "19_Delegation_of_Authority_Matrix_v3:sheet:Delegation of Authority:row:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "20_HV-Series_Product_Datasheet_RevC:page:1",
+      "documentId": "20_HV-Series_Product_Datasheet_RevC",
+      "sourceFile": "20_HV-Series_Product_Datasheet_RevC.pdf",
+      "sectionId": "page:1",
+      "sourceText": "Harrowgate Fluid Systems Ltd   |   HV-Series End-Suction Centrifugal Pumps   PUBLIC Page 1  HV-Series End-Suction Centrifugal Pumps  Product datasheet — revision C, September 2025  Document   DS-HV-001 rev C Issued by   Engineering, Harrowgate Fluid Systems Ltd",
+      "location": "page:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Page 1",
+        "summary": "Harrowgate Fluid Systems Ltd   |   HV-Series End-Suction Centrifugal Pumps   PUBLIC Page 1  HV-Series End-Suction Centrifugal Pumps  Product datasheet — revision C, September 2025  Document   DS-HV-001 rev C Issued by   Engineering, Harrowgate Fluid Systems Ltd",
+        "keywords": [
+          "harrowgate",
+          "fluid",
+          "systems",
+          "ltd",
+          "hv",
+          "series",
+          "end",
+          "suction",
+          "centrifugal",
+          "pumps",
+          "public",
+          "page"
+        ],
+        "hierarchy": [
+          "Page 1"
+        ]
+      },
+      "query": "harrowgate",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "20_HV-Series_Product_Datasheet_RevC"
+      ],
+      "expectedEvidenceIds": [
+        "20_HV-Series_Product_Datasheet_RevC:page:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "21_HV-Series_IOM_Manual_Rev7:paragraph:1",
+      "documentId": "21_HV-Series_IOM_Manual_Rev7",
+      "sourceFile": "21_HV-Series_IOM_Manual_Rev7.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "HV-Series Installation, Operation and Maintenance Manual",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "HV-Series Installation, Operation and Maintenance Manual",
+        "keywords": [
+          "hv",
+          "series",
+          "installation",
+          "operation",
+          "and",
+          "maintenance",
+          "manual"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "hv",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "21_HV-Series_IOM_Manual_Rev7"
+      ],
+      "expectedEvidenceIds": [
+        "21_HV-Series_IOM_Manual_Rev7:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "22_Warranty_and_Returns_Policy_v5:paragraph:1",
+      "documentId": "22_Warranty_and_Returns_Policy_v5",
+      "sourceFile": "22_Warranty_and_Returns_Policy_v5.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Warranty and Returns Policy",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Warranty and Returns Policy",
+        "keywords": [
+          "warranty",
+          "and",
+          "returns",
+          "policy"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "warranty",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "22_Warranty_and_Returns_Policy_v5"
+      ],
+      "expectedEvidenceIds": [
+        "22_Warranty_and_Returns_Policy_v5:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "23_Certification_and_Environmental_Register:sheet:Certifications:row:1",
+      "documentId": "23_Certification_and_Environmental_Register",
+      "sourceFile": "23_Certification_and_Environmental_Register.xlsx",
+      "sectionId": "sheet:Certifications:row:1",
+      "sourceText": "| Certification Register — as at 31 March 2026",
+      "location": "sheet:Certifications:row:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Sheet Certifications:row:1",
+        "summary": "| Certification Register — as at 31 March 2026",
+        "keywords": [
+          "certification",
+          "register",
+          "as",
+          "at",
+          "31",
+          "march",
+          "2026"
+        ],
+        "hierarchy": [
+          "Sheet Certifications:row:1"
+        ]
+      },
+      "query": "certification",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "23_Certification_and_Environmental_Register"
+      ],
+      "expectedEvidenceIds": [
+        "23_Certification_and_Environmental_Register:sheet:Certifications:row:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "24_Management_Accounts_FY2026:sheet:P&L:row:1",
+      "documentId": "24_Management_Accounts_FY2026",
+      "sourceFile": "24_Management_Accounts_FY2026.xlsx",
+      "sectionId": "sheet:P&L:row:1",
+      "sourceText": "| Management Accounts FY2026 — Profit and loss (£000)",
+      "location": "sheet:P&L:row:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Sheet P&L:row:1",
+        "summary": "| Management Accounts FY2026 — Profit and loss (£000)",
+        "keywords": [
+          "management",
+          "accounts",
+          "fy2026",
+          "profit",
+          "and",
+          "loss",
+          "000"
+        ],
+        "hierarchy": [
+          "Sheet P&L:row:1"
+        ]
+      },
+      "query": "management",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "24_Management_Accounts_FY2026"
+      ],
+      "expectedEvidenceIds": [
+        "24_Management_Accounts_FY2026:sheet:P&L:row:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    },
+    {
+      "id": "25_Project_Lantern_IC_Paper_Jan2026:paragraph:1",
+      "documentId": "25_Project_Lantern_IC_Paper_Jan2026",
+      "sourceFile": "25_Project_Lantern_IC_Paper_Jan2026.docx",
+      "sectionId": "paragraph:1",
+      "sourceText": "Project Lantern — Acquisition of Veldhuis Pompen B.V.",
+      "location": "paragraph:1",
+      "expectedFacts": [],
+      "expectedPageIndex": {
+        "title": "Paragraph 1",
+        "summary": "Project Lantern — Acquisition of Veldhuis Pompen B.V.",
+        "keywords": [
+          "project",
+          "lantern",
+          "acquisition",
+          "of",
+          "veldhuis",
+          "pompen"
+        ],
+        "hierarchy": [
+          "Paragraph 1"
+        ]
+      },
+      "query": "project",
+      "expectedPageHit": true,
+      "expectedRelevantDocumentIds": [
+        "25_Project_Lantern_IC_Paper_Jan2026"
+      ],
+      "expectedEvidenceIds": [
+        "25_Project_Lantern_IC_Paper_Jan2026:paragraph:1"
+      ],
+      "groundTruth": "review-required-deterministic-baseline"
+    }
+  ]
+}
