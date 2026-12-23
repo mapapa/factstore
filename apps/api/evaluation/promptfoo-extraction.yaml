@@ -1,0 +1,8 @@
+description: FactStore extraction agent evaluation
+prompts:
+  - '{{sourceText}}'
+providers:
+  - id: file://factstore-provider.ts
+    config:
+      mode: extraction
+tests: file://promptfoo-extraction-tests.yaml

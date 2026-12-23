@@ -1,0 +1,28 @@
+- vars:
+    sourceText: 'RTO: 24 hours'
+    expectedKeywords: '["rto","24","hours"]'
+    expectedSummary: 'Defines recovery targets.'
+    expectedHierarchy: '["Security policy","Recovery objectives"]'
+  assert:
+    - type: contains-json
+    - type: javascript
+      value: |
+        const parsed=JSON.parse(output);
+        const keywords=new Set(parsed.keywords.map(x=>x.toLowerCase()));
+        const expected=JSON.parse(context.vars.expectedKeywords);
+        return expected.every(x=>keywords.has(x.toLowerCase()));
+    - type: javascript
+      value: |
+        const parsed=JSON.parse(output);
+        return parsed.title.length>0&&parsed.summary.length>0&&parsed.hierarchy.length>0&&parsed.confidence>=0&&parsed.confidence<=1;
+    - type: javascript
+      value: |
+        const parsed=JSON.parse(output);
+        const expected=context.vars.expectedSummary.toLowerCase().split(/\W+/).filter(x=>x.length>2);
+        const actual=parsed.summary.toLowerCase();
+        return expected.every(term=>actual.includes(term));
+    - type: javascript
+      value: |
+        const parsed=JSON.parse(output);
+        const expected=JSON.parse(context.vars.expectedHierarchy);
+        return expected.length===parsed.hierarchy.length&&expected.every((x,i)=>x.toLowerCase()===parsed.hierarchy[i].toLowerCase());

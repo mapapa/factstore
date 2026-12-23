@@ -1,0 +1,36 @@
+[
+  {
+    "id": "rto-24-hours",
+    "sourceText": "RTO: 24 hours",
+    "location": "page:1",
+    "expectedFacts": [
+      {
+        "entity": "organisation",
+        "attribute": "rto",
+        "value": "24 hours",
+        "modality": "unknown",
+        "evidence": "RTO: 24 hours"
+      }
+    ],
+    "expectedPageIndex": { "title": "Page 1", "keywords": ["rto", "24", "hours"] },
+    "query": "RTO",
+    "expectedPageHit": true
+  },
+  {
+    "id": "rpo-2-hours",
+    "sourceText": "RPO: 2 hours",
+    "location": "page:2",
+    "expectedFacts": [
+      {
+        "entity": "organisation",
+        "attribute": "rpo",
+        "value": "2 hours",
+        "modality": "unknown",
+        "evidence": "RPO: 2 hours"
+      }
+    ],
+    "expectedPageIndex": { "title": "Page 2", "keywords": ["rpo", "2", "hours"] },
+    "query": "RPO",
+    "expectedPageHit": true
+  }
+]

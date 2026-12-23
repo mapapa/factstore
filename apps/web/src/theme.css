@@ -1,0 +1,14 @@
+:root{--mantine-color-body:#f6f7fb}body{margin:0}.header{background:#fff;border-bottom:1px solid #e8ecf4}.nav{background:#fcfdff;border-right:1px solid #e8eaf4}.content-area{min-height:100vh;background:#f6f7fb}.brand-dot{color:#6366ce}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.6px;color:#7b84b9}.login{display:grid;min-height:100vh;place-items:center;padding:20px;background:radial-gradient(ellipse at 80% 20%,#cbd0ff 0%,transparent 50%),linear-gradient(150deg,#f6f7fb,#ebeffe)}.login-box{max-width:470px;width:100%}.card{border-color:#e7e9f2}.snippet{white-space:pre-wrap;line-height:1.65;color:#4d5570}.claim{border:1px solid #dce1f6;background:#f6f7ff;padding:15px;border-radius:10px}.empty{background:#fafeff;border:1px dashed #c9cede}
+/* AG Grid status colors */
+.ag-grid-status-completed {
+  color: #087f5b;
+  font-weight: 600;
+}
+.ag-grid-status-failed {
+  color: #c92a2a;
+  font-weight: 600;
+}
+.ag-grid-status-processing {
+  color: #364fc7;
+  font-weight: 600;
+}

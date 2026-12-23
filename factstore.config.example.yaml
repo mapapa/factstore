@@ -1,0 +1,56 @@
+api:
+  url: http://127.0.0.1:8000
+  demo: yes
+
+processing:
+  mode: demo
+  # 12 by default; set to 36 for higher coverage and longer processing.
+  demoMaxWindows: 12
+
+arcade:
+  url: http://127.0.0.1:2480
+  database: harrowgate
+  username: root
+  password: playwithdata
+
+postgres:
+  langGraphUrl: postgresql://postgres:postgres123@127.0.0.1:5432/mydb
+
+llm:
+  url: http://127.0.0.1:11434/v1
+  model: llama3.2:3b
+  timeoutMs: 120000
+
+entityResolution:
+  embeddingModel: onnx-community/all-MiniLM-L6-v2-ONNX
+  threshold: 0.82
+
+conflictRules:
+  - id: same-document
+    priority: 10
+    kind: NONE
+    condition: same_document
+  - id: same-value
+    priority: 20
+    kind: NONE
+    condition: same_value
+  - id: different-scope
+    priority: 30
+    kind: APPARENT_DIFFERENCE
+    condition: different_scope
+  - id: different-effective-date
+    priority: 40
+    kind: LEGITIMATE_UPDATE
+    condition: different_effective_date
+  - id: unknown-modality
+    priority: 50
+    kind: UNCERTAIN
+    condition: unknown_modality
+  - id: same-modality
+    priority: 60
+    kind: CONTRADICTION
+    condition: same_modality
+  - id: different-modality
+    priority: 70
+    kind: APPARENT_DIFFERENCE
+    condition: different_modality

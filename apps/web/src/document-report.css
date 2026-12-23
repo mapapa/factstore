@@ -1,0 +1,37 @@
+.document-print-report {
+  display: none;
+}
+
+@media print {
+  body * {
+    display: none !important;
+  }
+  body :has(.document-print-report),
+  .document-print-report,
+  .document-print-report * {
+    display: revert !important;
+  }
+  body :has(.document-print-report) {
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    min-height: 0 !important;
+    max-width: none !important;
+  }
+  .document-print-report {
+    position: static;
+    width: 100%;
+    color: #000;
+    background: #fff;
+    font: 10pt sans-serif;
+  }
+  .document-print-report pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .report-entry {
+    break-inside: avoid;
+    margin-bottom: 0.6em;
+  }
+}

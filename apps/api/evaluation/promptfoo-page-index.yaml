@@ -1,0 +1,8 @@
+description: FactStore PageIndex agent evaluation
+prompts:
+  - '{{sourceText}}'
+providers:
+  - id: file://factstore-provider.ts
+    config:
+      mode: page-index
+tests: file://promptfoo-page-index-tests.yaml

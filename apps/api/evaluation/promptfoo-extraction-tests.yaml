@@ -1,0 +1,40 @@
+- vars:
+    sourceText: 'RTO: 24 hours'
+    expectedFacts:
+      - entity: organisation
+        attribute: rto
+        value: 24 hours
+        modality: unknown
+        evidence: 'RTO: 24 hours'
+  assert:
+    - type: contains-json
+    - type: javascript
+      value: |
+        const actual=JSON.parse(output).facts;
+        const expected=context.vars.expectedFacts;
+        const exact=(a,e)=>a.entity.toLowerCase()===e.entity.toLowerCase()&&a.attribute.toLowerCase()===e.attribute.toLowerCase()&&a.value.toLowerCase()===e.value.toLowerCase()&&a.modality.toLowerCase()===e.modality.toLowerCase()&&a.evidence.toLowerCase()===e.evidence.toLowerCase();
+        return expected.every(e=>actual.some(a=>exact(a,e)))&&actual.every(a=>expected.some(e=>exact(a,e)));
+    - type: javascript
+      value: |
+        const actual=JSON.parse(output).facts;
+        return actual.every(f=>context.vars.sourceText.toLowerCase().includes(f.evidence.toLowerCase()));
+- vars:
+    sourceText: 'RPO: 2 hours'
+    expectedFacts:
+      - entity: organisation
+        attribute: rpo
+        value: 2 hours
+        modality: unknown
+        evidence: 'RPO: 2 hours'
+  assert:
+    - type: contains-json
+    - type: javascript
+      value: |
+        const actual=JSON.parse(output).facts;
+        const expected=context.vars.expectedFacts;
+        const exact=(a,e)=>a.entity.toLowerCase()===e.entity.toLowerCase()&&a.attribute.toLowerCase()===e.attribute.toLowerCase()&&a.value.toLowerCase()===e.value.toLowerCase()&&a.modality.toLowerCase()===e.modality.toLowerCase()&&a.evidence.toLowerCase()===e.evidence.toLowerCase();
+        return expected.every(e=>actual.some(a=>exact(a,e)))&&actual.every(a=>expected.some(e=>exact(a,e)));
+    - type: javascript
+      value: |
+        const actual=JSON.parse(output).facts;
+        return actual.every(f=>context.vars.sourceText.toLowerCase().includes(f.evidence.toLowerCase()));

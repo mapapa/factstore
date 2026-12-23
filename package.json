@@ -1,0 +1,32 @@
+{
+  "name": "factstore",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @factstore/api",
+    "dev:web": "npm run dev -w @factstore/web",
+    "dev:all": "concurrently --kill-others-on-fail --names api,web \"npm run dev:api\" \"npm run dev:web\"",
+    "build": "npm run build -w @factstore/api && npm run build -w @factstore/web",
+    "test": "npm run test -w @factstore/api",
+    "evaluate": "npm run evaluate -w @factstore/api --",
+    "evaluate:promptfoo": "promptfoo eval --config apps/api/evaluation/promptfoo-extraction.yaml --output apps/api/evaluation/promptfoo-extraction-report.json && promptfoo eval --config apps/api/evaluation/promptfoo-page-index.yaml --output apps/api/evaluation/promptfoo-page-index-report.json",
+    "evaluate:workflow": "npm run evaluate:workflow -w @factstore/api",
+    "bootstrap": "npm run bootstrap -w @factstore/api --",
+    "generate:evaluation": "npm run generate:evaluation -w @factstore/api --",
+    "organize": "npm run organize -w @factstore/api --",
+    "format": "prettier --write \"apps/api/src/**/*.ts\" \"apps/api/test/**/*.ts\" \"apps/api/evaluation/*.{ts,mjs,yaml,yml,json}\" \"apps/web/src/**/*.{ts,tsx}\" \"apps/*/package.json\" \"package.json\"",
+    "format:check": "prettier --check \"apps/api/src/**/*.ts\" \"apps/api/test/**/*.ts\" \"apps/api/evaluation/*.{ts,mjs,yaml,yml,json}\" \"apps/web/src/**/*.{ts,tsx}\" \"apps/*/package.json\" \"package.json\""
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3",
+    "promptfoo": "^0.128.0"
+  }
+}

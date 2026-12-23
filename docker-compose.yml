@@ -1,0 +1,33 @@
+services:
+  arcade:
+    image: arcadedata/arcadedb:latest
+    ports:
+      - '127.0.0.1:2480:2480'
+    environment:
+      ARCADEDB_SETTINGS: '-Darcadedb.server.rootPassword=playwithdata'
+    volumes:
+      - arcade_databases:/home/arcadedb/databases
+      - arcade_config:/home/arcadedb/config
+      - arcade_log:/home/arcadedb/log
+      - arcade_backups:/home/arcadedb/backups
+  postgres:
+    image: postgres:18
+    ports:
+      - '127.0.0.1:5432:5432'
+    environment:
+      POSTGRES_DB: mydb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+    healthcheck:
+      test: ['CMD-SHELL','pg_isready -U postgres -d mydb']
+      interval: 5s
+      retries: 10
+      timeout: 3s
+    volumes:
+      - checkpoint_data:/var/lib/postgresql
+volumes:
+  arcade_databases:
+  arcade_config:
+  arcade_log:
+  arcade_backups:
+  checkpoint_data:
